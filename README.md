@@ -1,4 +1,4 @@
-Python Sales Pipeline Automation with Pandas
+# Python Sales Pipeline Automation with Pandas
 
 Description:
 This project automates the end-to-end data processing workflow from start to finish using Python and Pandas.
